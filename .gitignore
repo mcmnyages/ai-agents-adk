@@ -1,0 +1,14 @@
+# Environment variables
+.env
+
+# Virtual environment
+.venv/
+
+# VSCode editor configuration
+.vscode/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
